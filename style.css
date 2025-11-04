@@ -1,10 +1,37 @@
+*{
+    margin: 0;
+    color: white;
+    
+
+}
+
+
 li{
     display: inline-block;
     text-align: right;
 }
 
 h1{
-font-family: ;
+
 font-style: regular;
 font-size:160;
+}
+
+header{
+    background-image: url("image-header.png");
+    height: 100vh;
+}
+
+header li {
+    float: right;
+}
+
+
+h1{
+    text-align: center;
+}
+
+main{
+    background-color: black;
+
 }
